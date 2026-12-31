@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f172a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>East Coast Boys Roadtrip</title>
+<link rel="stylesheet" href="vendor/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>East Coast Boys Roadtrip</h1><p>60 days · 21 stops · v1</p></header>
+<main>
+  <section id="tab-map" class="tab on"><div id="map"></div></section>
+  <section id="tab-stops" class="tab"><ol id="list"></ol></section>
+  <section id="tab-budget" class="tab">
+    <div class="card">
+      <h2>Per person</h2>
+      <p class="big" id="total"></p>
+      <p id="verdict"></p>
+    </div>
+    <div class="card" id="costs"></div>
+    <p class="note">Rough estimates for 6 people in 2 cars, about 6,500 miles per car. Edit any number. Many campgrounds require the person booking to be 18 or 21+, so check before counting on a site.</p>
+  </section>
+</main>
+<nav>
+  <button data-tab="map" class="on">Map</button>
+  <button data-tab="stops">Stops</button>
+  <button data-tab="budget">Budget</button>
+</nav>
+<div id="sheet" hidden>
+  <div class="panel" role="dialog" aria-modal="true" aria-labelledby="s-name">
+    <div class="top">
+      <div><h2 id="s-name"></h2><p id="s-days"></p></div>
+      <button id="close" aria-label="Close">✕</button>
+    </div>
+    <ul id="todos"></ul>
+    <form id="add"><input id="new" maxlength="120" placeholder="Add something to do" autocomplete="off"><button>Add</button></form>
+    <div id="ideas"></div>
+    <div class="step"><button id="prev">‹ Previous</button><button id="next">Next ›</button></div>
+  </div>
+</div>
+<script src="vendor/leaflet.js"></script>
+<script src="stops.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
